@@ -1,1 +1,1 @@
-beetle-saturn https://github.com/libretro/beetle-saturn-libretro/archive/7126d65b83b65b4316736434ecca2f5ff4f1a3dd.tar.gz
+beetle-saturn https://github.com/libretro/beetle-saturn-libretro/archive/673f3e5bd5f410bb8a824f27fb591c904e365fcf.tar.gz

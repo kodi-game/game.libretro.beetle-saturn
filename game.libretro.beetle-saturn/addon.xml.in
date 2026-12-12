@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <addon id="game.libretro.beetle-saturn"
 		name="Sega - Saturn (Beetle Saturn)"
-		version="1.32.1.66"
+		version="1.32.1.67"
 		provider-name="Mednafen Team">
 	<requires>
 		<import addon="game.libretro" version="1.0.0"/>
@@ -25,7 +25,7 @@
 		<savestate_features>deterministic</savestate_features>
 	</extension>
 	<extension point="xbmc.addon.metadata">
-		<license>GPLv2</license>
+		<license>GPL-2.0-or-later</license>
 		<platform>@PLATFORM@</platform>
 		<source>https://github.com/kodi-game/game.libretro.beetle-saturn</source>
 		<assets>

@@ -6,7 +6,7 @@ Beetle Saturn is a port of Mednafen Saturn to the libretro API.
 
 ### License
 
-GPLv2
+GPL-2.0-or-later
 
 ### Icon
 
