@@ -90,7 +90,7 @@
 		<feature name="left" mapto="RETRO_DEVICE_ID_MOUSE_LEFT"/>
 		<feature name="right" mapto="RETRO_DEVICE_ID_MOUSE_RIGHT"/>
 		<feature name="middle" mapto="RETRO_DEVICE_ID_MOUSE_MIDDLE"/>
-		<feature name="start" mapto="RETRO_DEVICE_ID_JOYPAD_START"/>
+		<feature name="start" mapto="RETRO_DEVICE_ID_MOUSE_BUTTON_4"/>
 		<feature name="pointer" mapto="RETRO_DEVICE_MOUSE"/>
 	</controller>
 	<controller id="game.controller.saturn.twin.stick" type="RETRO_DEVICE_ANALOG" subclass="4">
